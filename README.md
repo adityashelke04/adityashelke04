@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <img src="light.svg" width="100%" alt="A chat beside an ASCII portrait of Aditya Shelke. The wifi is down. I hadn't noticed. And your dictation app? OpenVoice. It never needed wifi. And the scam detector? Lives on the phone. Same story. So what is the internet for? Showing you this. Below it, a graph of contributions over the last year.">
+  <img src="light.svg" width="100%" alt="An ASCII portrait of Aditya Shelke beside a list titled: Questions I couldn't leave alone. Why type, when speaking is faster? Became OpenVoice. Why should a screenshot leave my PC? Became SlipShot. Could a phone spot a scam by itself? Became Kavach. What should I learn next? Always open. Below it, a graph of contributions over the last year.">
 </picture>
 
 - **[OpenVoice](https://github.com/adityashelke04/OpenVoice)**: say "cube control get pods" and it types `kubectl get pods`. Dictation for Windows, no cloud.
