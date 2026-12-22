@@ -31,15 +31,15 @@
 <text class="a" x="24" y="270.4" textLength="202">;:;:;:::.,,,:;LGGCLLCGGGGCCGGGC;;;::;::;:;</text>
 <text class="a" x="24" y="280.0" textLength="202">;;:,:;;:,.::::iCGCCLLCCCLLCCCf;;::;;;;::::</text>
 <text class="a" x="24" y="289.6" textLength="202">;;;::,,:;;;::::;C0GCCCCCLLLt;;::;;;;;::;;;</text>
-<g class="b" style="animation-delay:0.00s"><rect x="252" y="24" width="159" height="29" rx="13" fill="#3d444d"/><text x="332" y="44" text-anchor="middle">Who is behind this?</text></g>
-<g class="b" style="animation-delay:0.55s"><rect x="333" y="58" width="283" height="29" rx="13" fill="#6b2a10"/><text x="474" y="78" text-anchor="middle">Aditya Shelke. Remember the name.  ✓✓</text></g>
-<g class="b" style="animation-delay:1.10s"><rect x="252" y="92" width="152" height="29" rx="13" fill="#3d444d"/><text x="328" y="112" text-anchor="middle">What do you bring?</text></g>
-<g class="b" style="animation-delay:1.65s"><rect x="326" y="126" width="290" height="29" rx="13" fill="#6b2a10"/><text x="471" y="146" text-anchor="middle">Python, SQL, APIs. And the answer.  ✓✓</text></g>
-<g class="b" style="animation-delay:2.20s"><rect x="252" y="160" width="214" height="29" rx="13" fill="#3d444d"/><text x="359" y="180" text-anchor="middle">Who answers when it breaks?</text></g>
-<g class="b" style="animation-delay:2.75s"><rect x="340" y="194" width="276" height="29" rx="13" fill="#6b2a10"/><text x="478" y="214" text-anchor="middle">I do. The team takes the credit.  ✓✓</text></g>
-<g class="b" style="animation-delay:3.30s"><rect x="252" y="228" width="166" height="29" rx="13" fill="#3d444d"/><text x="335" y="248" text-anchor="middle">When is it finished?</text></g>
-<g class="b" style="animation-delay:3.85s"><rect x="381" y="262" width="235" height="29" rx="13" fill="#6b2a10"/><text x="498" y="282" text-anchor="middle">When you stop noticing it.  ✓✓</text></g>
-<path d="M24 308H616" stroke="#3d444d"/><text class="m" x="24" y="331">sent → delivered → <tspan fill="#ff8a5c" font-weight="700">read by you, just now</tspan></text><text x="24" y="369" style="font-weight:700">1,093 contributions delivered in the last year</text>
+<g class="b" style="animation-delay:0.00s"><rect x="252" y="24" width="145" height="29" rx="13" fill="#3d444d"/><text x="325" y="44" text-anchor="middle">The wifi is down.</text></g>
+<g class="b" style="animation-delay:0.55s"><rect x="443" y="58" width="173" height="29" rx="13" fill="#6b2a10"/><text x="530" y="78" text-anchor="middle">I hadn&#x27;t noticed.  ✓✓</text></g>
+<g class="b" style="animation-delay:1.10s"><rect x="252" y="92" width="187" height="29" rx="13" fill="#3d444d"/><text x="345" y="112" text-anchor="middle">And your dictation app?</text></g>
+<g class="b" style="animation-delay:1.65s"><rect x="340" y="126" width="276" height="29" rx="13" fill="#6b2a10"/><text x="478" y="146" text-anchor="middle">OpenVoice. It never needed wifi.  ✓✓</text></g>
+<g class="b" style="animation-delay:2.20s"><rect x="252" y="160" width="180" height="29" rx="13" fill="#3d444d"/><text x="342" y="180" text-anchor="middle">And the scam detector?</text></g>
+<g class="b" style="animation-delay:2.75s"><rect x="346" y="194" width="270" height="29" rx="13" fill="#6b2a10"/><text x="481" y="214" text-anchor="middle">Lives on the phone. Same story.  ✓✓</text></g>
+<g class="b" style="animation-delay:3.30s"><rect x="252" y="228" width="221" height="29" rx="13" fill="#3d444d"/><text x="363" y="248" text-anchor="middle">So what is the internet for?</text></g>
+<g class="b" style="animation-delay:3.85s"><rect x="443" y="262" width="173" height="29" rx="13" fill="#6b2a10"/><text x="530" y="282" text-anchor="middle">Showing you this.  ✓✓</text></g>
+<path d="M24 308H616" stroke="#3d444d"/><text class="m" x="24" y="331">sent → delivered → <tspan fill="#ff8a5c" font-weight="700">read by you, just now</tspan></text><text x="24" y="369" style="font-weight:700">1,094 contributions delivered in the last year</text>
 <rect x="24.0" y="384.0" width="8.8" height="8.8" rx="2" fill="#212830"/>
 <rect x="24.0" y="395.2" width="8.8" height="8.8" rx="2" fill="#212830"/>
 <rect x="24.0" y="406.3" width="8.8" height="8.8" rx="2" fill="#212830"/>

@@ -4,10 +4,10 @@ from html import escape
 
 USER = "adityashelke04"
 CHAT = [
-    ("them", "Who is behind this?"), ("me", "Aditya Shelke. Remember the name."),
-    ("them", "What do you bring?"), ("me", "Python, SQL, APIs. And the answer."),
-    ("them", "Who answers when it breaks?"), ("me", "I do. The team takes the credit."),
-    ("them", "When is it finished?"), ("me", "When you stop noticing it."),
+    ("them", "The wifi is down."), ("me", "I hadn't noticed."),
+    ("them", "And your dictation app?"), ("me", "OpenVoice. It never needed wifi."),
+    ("them", "And the scam detector?"), ("me", "Lives on the phone. Same story."),
+    ("them", "So what is the internet for?"), ("me", "Showing you this."),
 ]
 THEMES = {
     "dark": dict(bg="#151b23", ink="#f0f6fc", mut="#9198a1", line="#3d444d", them="#3d444d", me="#6b2a10", hot="#ff8a5c",
