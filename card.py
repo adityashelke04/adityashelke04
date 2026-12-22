@@ -4,10 +4,10 @@ from html import escape
 
 USER = "adityashelke04"
 CHAT = [
-    ("them", "who is this?"), ("me", "Aditya. I love building things."),
-    ("them", "like what?"), ("me", "OpenVoice. You talk, it types."),
-    ("them", "what do you know?"), ("me", "Python, SQL and APIs. Still learning."),
-    ("them", "and in a team?"), ("me", "I like to lead."),
+    ("them", "Who is behind this?"), ("me", "Aditya Shelke. I build what I wish existed."),
+    ("them", "What have you built?"), ("me", "OpenVoice. You speak, it writes."),
+    ("them", "What do you work with?"), ("me", "Python, SQL, APIs and whatever comes next."),
+    ("them", "And in a team?"), ("me", "I lead."),
 ]
 THEMES = {
     "dark": dict(bg="#151b23", ink="#f0f6fc", mut="#9198a1", line="#3d444d", them="#3d444d", me="#6b2a10", hot="#ff8a5c",
@@ -33,7 +33,7 @@ def draw(theme, portrait, cal):
         out.append(f'<text class="a" x="{PAD}" y="{40 + i * 9.6:.1f}" textLength="202">{escape(row.ljust(42))}</text>')
     for i, (who, words) in enumerate(CHAT):
         words += "  ✓✓" if who == "me" else ""
-        w, y = len(words) * 6.9 + 24, 24 + i * 34
+        w, y = len(words) * 6.9 + 28, 24 + i * 34
         x = W - PAD - w if who == "me" else 252
         out.append(f'<g class="b" style="animation-delay:{i * .55:.2f}s"><rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="29" rx="13" fill="{t[who]}"/>'
                    f'<text x="{x + w / 2:.0f}" y="{y + 20}" text-anchor="middle">{escape(words)}</text></g>')
