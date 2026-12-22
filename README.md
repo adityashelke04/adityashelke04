@@ -7,6 +7,4 @@
 - **[SlipShot](https://github.com/adityashelke04/SlipShot)**: local-only screenshot capture and annotation.
 - **[Kavach](https://github.com/adityashelke04/Kavach-iqoo_hackathon)**: scam detection that runs on your phone.
 
-I own the idea, the decisions and the standard. AI writes most of the code.
-
 [Portfolio](https://aditya-shelke-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/adityashelke04) · [Email](mailto:adityashelke04@gmail.com)
