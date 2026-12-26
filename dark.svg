@@ -36,7 +36,7 @@
 <g class="b" style="animation-delay:0.5s"><rect x="252" y="121" width="276" height="30" rx="13" fill="#6b2a10"/><text x="390" y="141" text-anchor="middle">Why should a screenshot leave my PC?</text><text class="m" x="265" y="168">→ became SlipShot</text></g>
 <g class="b" style="animation-delay:1.0s"><rect x="252" y="180" width="276" height="30" rx="13" fill="#6b2a10"/><text x="390" y="200" text-anchor="middle">Could a phone spot a scam by itself?</text><text class="m" x="265" y="227">→ became Kavach</text></g>
 <g class="b" style="animation-delay:1.5s"><rect x="252" y="239" width="200" height="30" rx="13" fill="#6b2a10"/><text x="352" y="259" text-anchor="middle">What should I learn next?</text><text class="m" x="265" y="286">→ always open</text></g>
-<path d="M24 308H616" stroke="#3d444d"/><text x="24" y="339" style="font-weight:700">1,122 contributions in the last year</text>
+<path d="M24 308H616" stroke="#3d444d"/><text x="24" y="339" style="font-weight:700">1,135 contributions in the last year</text>
 <rect x="24.0" y="354.0" width="8.8" height="8.8" rx="2" fill="#212830"/>
 <rect x="24.0" y="365.2" width="8.8" height="8.8" rx="2" fill="#212830"/>
 <rect x="24.0" y="376.3" width="8.8" height="8.8" rx="2" fill="#212830"/>
@@ -406,5 +406,6 @@
 <rect x="604.8" y="376.3" width="8.8" height="8.8" rx="2" fill="#56d364"/>
 <rect x="604.8" y="387.5" width="8.8" height="8.8" rx="2" fill="#212830"/>
 <rect x="604.8" y="398.7" width="8.8" height="8.8" rx="2" fill="#212830"/>
-<rect x="604.8" y="409.8" width="8.8" height="8.8" rx="2" fill="#212830"/>
+<rect x="604.8" y="409.8" width="8.8" height="8.8" rx="2" fill="#196c2e"/>
+<rect x="604.8" y="421.0" width="8.8" height="8.8" rx="2" fill="#212830"/>
 </svg>
